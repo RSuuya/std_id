@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">StudentCard</string>
+    <string name="student_name">Lubega Joseph</string>
+    <string name="programme">Bachelor of Information Technology</string>
+    <string name="reg_number">21/U/1234/EAS/PS</string>
+    <string name="issue_date">10/01/2024</string>
+    <string name="expiry_date">10/01/2027</string>
+</resources>
